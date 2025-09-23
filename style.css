@@ -34,7 +34,11 @@ main {
 
 /* Header & Nav */
 .main-header {
+  position: sticky;
+  top: 0;
   padding: 20px 0;
+  background-color: #0d1117;
+  z-index: 1000;
 }
 
 .main-header nav {
